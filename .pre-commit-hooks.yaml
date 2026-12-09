@@ -1,0 +1,7 @@
+- id: specfirst-qa
+  name: SpecFirst QA specification check
+  description: Score AI-agent task specifications before execution
+  entry: specfirst --min-score 70 --file
+  language: python
+  types: [markdown]
+  require_serial: true

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "specfirst-qa"
-version = "0.1.0"
+version = "0.1.1"
 description = "Specification-quality assurance for agentic AI development"
 readme = "README.md"
 requires-python = ">=3.10"

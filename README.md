@@ -60,7 +60,28 @@ Use it as a quality gate:
 specfirst --file task.md --min-score 70
 ```
 
-The command exits with status `2` when the specification is below the threshold.
+The command exits with status `2` when the specification is below the threshold. Multiple files can be checked by repeating `--file`.
+
+## Use as a GitHub Action
+
+```yaml
+- uses: actions/checkout@v5
+- uses: rupeshkonduru123/specfirst-qa@main
+  with:
+    file: docs/task-specification.md
+    min-score: "70"
+```
+
+## Use with pre-commit
+
+```yaml
+repos:
+  - repo: https://github.com/rupeshkonduru123/specfirst-qa
+    rev: main
+    hooks:
+      - id: specfirst-qa
+        files: ^docs/specs/.*\.md$
+```
 
 ## Python API
 
@@ -101,6 +122,7 @@ These are internal paired-template results. They verify that the implementation 
 ## Research and adoption plan
 
 - [`docs/methodology.md`](docs/methodology.md) — scoring model, research question, and evaluation design.
+- [`docs/specbench.md`](docs/specbench.md) — SpecBench dataset card, intended use, and limitations.
 - [`docs/paper_outline.md`](docs/paper_outline.md) — peer-reviewed paper structure and evidence requirements.
 - [`docs/adoption_and_survey_plan.md`](docs/adoption_and_survey_plan.md) — adoption metrics and user-impact survey design.
 

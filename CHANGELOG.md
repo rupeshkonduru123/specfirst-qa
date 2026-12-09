@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.1
+
+- Added a composite GitHub Action for specification-quality gates.
+- Added pre-commit hook support.
+- Added multi-file CLI checks and cleaner CLI error handling.
+- Added `python -m specfirst_qa` support.
+- Added a SpecBench dataset card and security policy.
+- Updated GitHub Actions dependencies to Node 24-compatible majors.
+
 ## 0.1.0
 
 - Initial SpecFirst QA framework.

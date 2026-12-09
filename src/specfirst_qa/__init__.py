@@ -3,4 +3,4 @@
 from .analyzer import DIMENSIONS, SpecReport, analyze_specification, render_brief
 
 __all__ = ["DIMENSIONS", "SpecReport", "analyze_specification", "render_brief"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
