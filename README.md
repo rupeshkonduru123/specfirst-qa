@@ -66,7 +66,7 @@ The command exits with status `2` when the specification is below the threshold.
 
 ```yaml
 - uses: actions/checkout@v5
-- uses: rupeshkonduru123/specfirst-qa@main
+- uses: rupeshkonduru123/specfirst-qa@v0.1.1
   with:
     file: docs/task-specification.md
     min-score: "70"
@@ -77,7 +77,7 @@ The command exits with status `2` when the specification is below the threshold.
 ```yaml
 repos:
   - repo: https://github.com/rupeshkonduru123/specfirst-qa
-    rev: main
+    rev: v0.1.1
     hooks:
       - id: specfirst-qa
         files: ^docs/specs/.*\.md$
