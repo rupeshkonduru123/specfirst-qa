@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="SpecFirst QA demo">
+  <rect width="960" height="540" fill="#0d1117"/>
+  <rect x="35" y="35" width="890" height="470" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <circle cx="72" cy="65" r="7" fill="#f85149"/><circle cx="99" cy="65" r="7" fill="#d29922"/><circle cx="126" cy="65" r="7" fill="#3fb950"/>
+  <text x="155" y="72" font-family="monospace" font-size="20" font-weight="bold" fill="#e6edf3">SpecFirst QA demo</text>
+  <line x1="35" y1="92" x2="925" y2="92" stroke="#30363d" stroke-width="2"/>
+
+  <g opacity="1">
+    <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;0.18;0.22;0.72;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <text x="75" y="150" font-family="monospace" font-size="28" font-weight="bold" fill="#e6edf3">A vague request to an AI agent</text>
+    <rect x="75" y="185" width="810" height="135" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+    <text x="105" y="240" font-family="monospace" font-size="24" fill="#58a6ff">"Build a simple, fast, robust churn</text>
+    <text x="105" y="280" font-family="monospace" font-size="24" fill="#58a6ff">dashboard ASAP. Handle data properly."</text>
+    <text x="75" y="390" font-family="monospace" font-size="24" fill="#3fb950">$ specfirst --file task.md</text>
+    <text x="75" y="455" font-family="monospace" font-size="22" fill="#8b949e">Before the agent starts building...</text>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2;0.24;0.42;0.46;1" dur="10s" repeatCount="indefinite"/>
+    <text x="75" y="150" font-family="monospace" font-size="28" font-weight="bold" fill="#e6edf3">SpecFirst QA checks readiness</text>
+    <text x="75" y="215" font-family="monospace" font-size="36" font-weight="bold" fill="#f85149">Score: 8.6/100 (F)</text>
+    <rect x="75" y="245" width="810" height="24" rx="12" fill="#21262d"/><rect x="75" y="245" width="70" height="24" rx="12" fill="#f85149"/>
+    <text x="75" y="330" font-family="monospace" font-size="27" font-weight="bold" fill="#f85149">Readiness: NOT READY</text>
+    <text x="75" y="390" font-family="monospace" font-size="22" fill="#e6edf3">Missing: domain rules, acceptance criteria,</text>
+    <text x="75" y="425" font-family="monospace" font-size="22" fill="#e6edf3">constraints, edge cases, users, scope</text>
+    <text x="75" y="480" font-family="monospace" font-size="22" fill="#d29922">The agent would have to guess.</text>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.44;0.48;0.68;0.72;1" dur="10s" repeatCount="indefinite"/>
+    <text x="75" y="150" font-family="monospace" font-size="28" font-weight="bold" fill="#e6edf3">Ask highest-value questions first</text>
+    <g font-family="monospace" font-size="21" fill="#e6edf3">
+      <rect x="75" y="185" width="810" height="58" rx="12" fill="#0d1117" stroke="#30363d"/><text x="100" y="222">1. What churn rule must never be violated?</text>
+      <rect x="75" y="260" width="810" height="58" rx="12" fill="#0d1117" stroke="#30363d"/><text x="100" y="297">2. How will success be verified?</text>
+      <rect x="75" y="335" width="810" height="58" rx="12" fill="#0d1117" stroke="#30363d"/><text x="100" y="372">3. What privacy and performance limits apply?</text>
+      <rect x="75" y="410" width="810" height="58" rx="12" fill="#0d1117" stroke="#30363d"/><text x="100" y="447">4. What happens with missing or duplicate data?</text>
+    </g>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.7;0.74;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <text x="75" y="150" font-family="monospace" font-size="28" font-weight="bold" fill="#e6edf3">After clarification</text>
+    <text x="75" y="205" font-family="monospace" font-size="22" fill="#58a6ff">90-day churn rule • CSV schema • privacy limits</text>
+    <text x="75" y="240" font-family="monospace" font-size="22" fill="#58a6ff">edge cases • acceptance tests • clear scope</text>
+    <text x="75" y="325" font-family="monospace" font-size="38" font-weight="bold" fill="#3fb950">Score: 100/100 (A)</text>
+    <rect x="75" y="355" width="810" height="24" rx="12" fill="#21262d"/><rect x="75" y="355" width="810" height="24" rx="12" fill="#3fb950"/>
+    <text x="75" y="435" font-family="monospace" font-size="28" font-weight="bold" fill="#3fb950">Readiness: READY</text>
+    <text x="75" y="480" font-family="monospace" font-size="22" fill="#e6edf3">Now the agent can build the right thing.</text>
+  </g>
+</svg>

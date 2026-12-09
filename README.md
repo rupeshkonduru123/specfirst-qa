@@ -10,6 +10,8 @@ SpecFirst QA measures whether a task is specified well enough for an AI agent to
 
 > In simple words: it stops an AI agent from efficiently building the wrong thing because the request was vague.
 
+![SpecFirst QA demo: a vague request scores 8.6/100, SpecFirst QA asks clarification questions, and the clarified specification scores 100/100](assets/specfirst-demo.svg)
+
 ## Why this problem matters
 
 Anthropic analysed approximately **400,000 Claude Code sessions from about 235,000 people** and found that people make most planning decisions while Claude makes most execution decisions. Greater domain expertise was associated with more successful sessions. This is platform/session research, not a conventional people survey. Source: [Agentic coding and persistent returns to expertise](https://www.anthropic.com/research/claude-code-expertise).
