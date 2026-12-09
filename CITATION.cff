@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use SpecFirst QA or SpecBench, please cite it as below."
+title: "SpecFirst QA: Specification-Quality Assurance for Agentic AI Development"
+type: software
+authors:
+  - family-names: Konduru
+    given-names: Rupesh
+version: 0.1.0
+date-released: 2026-12-08
+repository-code: "https://github.com/rupeshkonduru123/specfirst-qa"
+license: MIT
+keywords:
+  - AI agents
+  - specification quality
+  - requirements engineering
+  - benchmark
